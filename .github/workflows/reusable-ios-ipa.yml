@@ -164,7 +164,7 @@ jobs:
 
     steps:
       - name: Checkout caller repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
         with:
           ref: ${{ inputs.checkout-ref }}
 
@@ -255,7 +255,7 @@ jobs:
           PY
 
       - name: Checkout xcode-linux-arm-action
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
         with:
           repository: ${{ steps.prep.outputs.action_repo }}
           ref: ${{ steps.prep.outputs.action_ref }}
