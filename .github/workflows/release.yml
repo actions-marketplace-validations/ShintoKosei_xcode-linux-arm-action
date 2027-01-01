@@ -44,7 +44,7 @@ jobs:
           echo "Resolved release tag '${TAG}' -> floating major tag '${FLOATING}'"
 
       - name: Checkout release tag
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
         with:
           ref: ${{ steps.meta.outputs.tag }}
           fetch-depth: 0
